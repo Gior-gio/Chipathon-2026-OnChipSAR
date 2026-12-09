@@ -28,6 +28,15 @@ pins:
     io_type: ground
   - name: VDD
     io_type: power
+  - name: Vin
+    io_type: analog
+    secondary_esd: true
+  - name: VRP
+    io_type: analog
+    secondary_esd: true
+  - name: VRN
+    io_type: analog
+    secondary_esd: true
   - name: CLK 
     io_type: input_cmos
   - name: SAMP 
@@ -54,13 +63,4 @@ pins:
     io_type: bidirectional
   - name: eoc
     io_type: bidirectional
-  - name: Vin
-    io_type: analog
-    secondary_esd: true
-  - name: VRP
-    io_type: analog
-    secondary_esd: true
-  - name: VRN
-    io_type: analog
-    secondary_esd: true
 
