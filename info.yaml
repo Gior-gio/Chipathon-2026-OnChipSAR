@@ -28,7 +28,7 @@ pins:
     io_type: ground
   - name: VDD
     io_type: power
-  - name: Vin
+  - name: VIN
     io_type: analog
     secondary_esd: true
   - name: VRP
@@ -61,6 +61,6 @@ pins:
     io_type: bidirectional
   - name: B[0]
     io_type: bidirectional
-  - name: eoc
+  - name: EOC
     io_type: bidirectional
 
