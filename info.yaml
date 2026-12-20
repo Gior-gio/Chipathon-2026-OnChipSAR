@@ -61,6 +61,6 @@ pins:
     io_type: bidirectional
   - name: B[0]
     io_type: bidirectional
-  - name: EOC
+  - name: eoc
     io_type: bidirectional
 

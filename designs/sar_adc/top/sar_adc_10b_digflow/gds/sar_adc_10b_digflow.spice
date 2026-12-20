@@ -1,7 +1,7 @@
 ** sch_path: /foss/designs/Chipathon-2026-OnChipSAR/designs/sar_adc/top/sar_adc_10b_digflow/xschem/sar_adc_10b_digflow.sch
-.subckt sar_adc_10b_digflow VIN VDD VSS VRP VX
+.subckt sar_adc_10b_digflow VIN VDD VSS VRP
 + B[9] B[8] B[7] B[6] B[5] B[4] B[3] B[2] B[1] B[0]
-+ SAMP CLK VY VRN eoc
++ SAMP CLK VRN eoc
 + B_CS[0] B_CS[1] B_CS[2] B_CS[3] B_CS[4]
 + B_CS[5] B_CS[6] B_CS[7] B_CS[8] B_CS[9]
 + B_IE[0] B_IE[1] B_IE[2] B_IE[3] B_IE[4]
