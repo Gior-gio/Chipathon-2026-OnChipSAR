@@ -758,11 +758,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#f84e38</frame-color>
-  <fill-color>#f84e38</fill-color>
+  <frame-color>#ff0000</frame-color>
+  <fill-color>#ff0000</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -776,11 +776,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#01ff6b</frame-color>
-  <fill-color>#01ff6b</fill-color>
+  <frame-color>#000080</frame-color>
+  <fill-color>#000080</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I1</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -794,11 +794,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#c01202</frame-color>
-  <fill-color>#c01202</fill-color>
+  <frame-color>#00ffff</frame-color>
+  <fill-color>#00ffff</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -812,11 +812,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#2f93c0</frame-color>
-  <fill-color>#2f93c0</fill-color>
+  <frame-color>#ddff00</frame-color>
+  <fill-color>#ddff00</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -830,11 +830,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#867300</frame-color>
-  <fill-color>#867300</fill-color>
+  <frame-color>#008080</frame-color>
+  <fill-color>#008080</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -848,11 +848,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#e86c70</frame-color>
-  <fill-color>#e86c70</fill-color>
+  <frame-color>#500080</frame-color>
+  <fill-color>#500080</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -866,11 +866,11 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#26676b</frame-color>
-  <fill-color>#26676b</fill-color>
+  <frame-color>#606060</frame-color>
+  <fill-color>#606060</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
+  <dither-pattern>I15</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
@@ -1464,12 +1464,12 @@
   <fill-color>#10c9d8</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
+  <dither-pattern>I1</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
   <transparent>false</transparent>
-  <width>1</width>
+  <width>3</width>
   <marked>false</marked>
   <xfill>false</xfill>
   <animation>0</animation>
@@ -1644,12 +1644,12 @@
   <fill-color>#9f3b8a</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
+  <dither-pattern>I1</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
   <transparent>false</transparent>
-  <width>1</width>
+  <width>3</width>
   <marked>false</marked>
   <xfill>false</xfill>
   <animation>0</animation>
@@ -1680,12 +1680,12 @@
   <fill-color>#5de533</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
-  <line-style/>
+  <dither-pattern>I1</dither-pattern>
+  <line-style>I2</line-style>
   <valid>true</valid>
   <visible>true</visible>
   <transparent>false</transparent>
-  <width>1</width>
+  <width>2</width>
   <marked>false</marked>
   <xfill>false</xfill>
   <animation>0</animation>
@@ -1698,12 +1698,12 @@
   <fill-color>#b654a3</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
-  <line-style/>
+  <dither-pattern>I1</dither-pattern>
+  <line-style>I2</line-style>
   <valid>true</valid>
   <visible>true</visible>
   <transparent>false</transparent>
-  <width>1</width>
+  <width>2</width>
   <marked>false</marked>
   <xfill>false</xfill>
   <animation>0</animation>
@@ -1910,16 +1910,16 @@
  </properties>
  <properties>
   <expanded>false</expanded>
-  <frame-color>#44fa82</frame-color>
-  <fill-color>#44fa82</fill-color>
+  <frame-color>#808080</frame-color>
+  <fill-color>#808080</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I9</dither-pattern>
+  <dither-pattern>I1</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
   <transparent>false</transparent>
-  <width>1</width>
+  <width>3</width>
   <marked>false</marked>
   <xfill>false</xfill>
   <animation>0</animation>
@@ -2004,7 +2004,7 @@
   <fill-color>#e9465c</fill-color>
   <frame-brightness>0</frame-brightness>
   <fill-brightness>0</fill-brightness>
-  <dither-pattern>I5</dither-pattern>
+  <dither-pattern>I31</dither-pattern>
   <line-style/>
   <valid>true</valid>
   <visible>true</visible>
