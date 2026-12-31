@@ -992,10 +992,10 @@ xSWN3 VDD SW1n[3] SW0n[3] VSS CN[3] VIN VRY[1] VRX[1] VRP dac_sw_4state_A
 * noconn COMPN
 
 * Antenna Diodes
-DVXN VSS VX diode_nd2ps_06v0 area=0.4536p pj=3.24u m=7
-DVXP VX VDD diode_pd2nw_06v0 area=0.4536p pj=3.24u m=7
-DVYN VSS VY diode_nd2ps_06v0 area=0.4536p pj=3.24u m=7
-DVYP VY VDD diode_pd2nw_06v0 area=0.4536p pj=3.24u m=7
+DVXN VSS VX diode_nd2ps_06v0 area=0.2032p pj=1.86u m=7
+DVXP VX VDD diode_pd2nw_06v0 area=0.2032p pj=1.86u m=7
+DVYN VSS VY diode_nd2ps_06v0 area=0.2032p pj=1.86u m=7
+DVYP VY VDD diode_pd2nw_06v0 area=0.2032p pj=1.86u m=7
 
 .ends
 
